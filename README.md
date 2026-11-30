@@ -1,30 +1,51 @@
-<div align="center">
+<div align="left">
 
-# Riyad Ayman Shoura
+# Hi there 👋
 
-### Mathematics & Computer Science Student | Aspiring Data Engineer
+<img src="https://img.shields.io/badge/Hi%2C%20I'm%20Riyad-E9E9EB?style=flat&labelColor=E9E9EB&color=E9E9EB" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=750&lines=Exploring+Data+Engineering;Building+End-to-End+Data+Pipelines;Transforming+Raw+Data+into+Insights;Designing+Relational+Database+Systems;Exploring+ETL+Workflows;Learning+Cloud+Data+Engineering;Building+Data-Driven+Applications;Developing+Recommendation+Engines;Exploring+AI-Powered+Systems;Connecting+Data+Engineering+with+AI" alt="Typing SVG" />
+<br>
 
-<br/>
+<img src="https://img.shields.io/badge/Mathematics%20%26%20Computer%20Science%20Student-E9E9EB?style=flat&labelColor=E9E9EB&color=E9E9EB" />
+
+<br>
+
+<img src="https://img.shields.io/badge/Aspiring%20Data%20Engineer-E9E9EB?style=flat&labelColor=E9E9EB&color=E9E9EB" />
+
+<br>
+
+<img src="https://img.shields.io/badge/Building%20Data%20Pipelines%20%26%20ETL%20Workflows-E9E9EB?style=flat&labelColor=E9E9EB&color=E9E9EB" />
+
+<br>
+
+<img src="https://img.shields.io/badge/Exploring%20Cloud%20%26%20Big%20Data-E9E9EB?style=flat&labelColor=E9E9EB&color=E9E9EB" />
+
+<br>
+
+<img src="https://img.shields.io/badge/Interested%20in%20AI%20%26%20Data--Driven%20Systems-E9E9EB?style=flat&labelColor=E9E9EB&color=E9E9EB" />
+
+<br><br>
+
+**Reach out to me**
 
 <a href="https://github.com/riy3d">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" />
 </a>
+
 <a href="https://www.linkedin.com/in/riyad-ayman-771585361/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" />
 </a>
+
 <a href="mailto:riyadaymanshora@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+<img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" />
 </a>
 
-<br/><br/>
+<br><br>
 
-<img src="https://komarev.com/ghpvc/?username=riy3d&style=flat-square&color=blue" alt="Profile Views" />
+**Explore my repositories:** 
+<a href="https://github.com/riy3d?tab=repositories">My GitHub Repositories</a>
 
 </div>
-
----
 
 <!-- ABOUT ME -->
 
