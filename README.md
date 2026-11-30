@@ -1,29 +1,24 @@
-<div align="center">
+# Riyad Ayman Shoura
 
-# Hi there 👋
+### Mathematics & Computer Science Student | Aspiring Data Engineer
 
-# Hi, I'm Riyad
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=750&lines=Exploring+Data+Engineering;Building+End-to-End+Data+Pipelines;Transforming+Raw+Data+into+Insights;Designing+Relational+Database+Systems;Exploring+ETL+Workflows;Learning+Cloud+Data+Engineering;Building+Data-Driven+Applications;Developing+Recommendation+Engines;Exploring+AI-Powered+Systems;Connecting+Data+Engineering+with+AI" alt="Typing SVG" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Arial&weight=600&size=27&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=900&height=65&lines=Mathematics+%26+Computer+Science+Student;Aspiring+Data+Engineer;Building+End-to-End+Data+Pipelines;Exploring+ETL+%26+Data+Integration;Learning+Cloud+%26+Big+Data+Technologies;Transforming+Raw+Data+into+Insights;Exploring+AI-Powered+Data+Systems" 
-alt="Typing SVG" />
+<br/>
 
-<br/><br/>
-
-<a href="https://github.com/riy3ddd">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="40"/>
+<a href="https://github.com/riy3d">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
 </a>
-&nbsp;
 <a href="https://www.linkedin.com/in/riyad-ayman-771585361/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="40"/>
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-&nbsp;
 <a href="mailto:riyadaymanshora@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="40"/>
+  <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=riy3ddd&style=for-the-badge&color=36BCF7" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=riy3d&style=flat-square&color=blue" alt="Profile Views" />
 
 </div>
 
