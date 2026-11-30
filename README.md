@@ -1,49 +1,29 @@
-<div align="left">
+<div align="center">
 
 # Hi there 👋
 
-<img src="https://img.shields.io/badge/Hi%2C%20I'm%20Riyad-E9E9EB?style=flat&labelColor=E9E9EB&color=E9E9EB" />
+# Hi, I'm Riyad
 
-<br>
+<img src="https://readme-typing-svg.demolab.com?font=Arial&weight=600&size=27&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=900&height=65&lines=Mathematics+%26+Computer+Science+Student;Aspiring+Data+Engineer;Building+End-to-End+Data+Pipelines;Exploring+ETL+%26+Data+Integration;Learning+Cloud+%26+Big+Data+Technologies;Transforming+Raw+Data+into+Insights;Exploring+AI-Powered+Data+Systems" 
+alt="Typing SVG" />
 
-<img src="https://img.shields.io/badge/Mathematics%20%26%20Computer%20Science%20Student-E9E9EB?style=flat&labelColor=E9E9EB&color=E9E9EB" />
+<br/><br/>
 
-<br>
-
-<img src="https://img.shields.io/badge/Aspiring%20Data%20Engineer-E9E9EB?style=flat&labelColor=E9E9EB&color=E9E9EB" />
-
-<br>
-
-<img src="https://img.shields.io/badge/Building%20Data%20Pipelines%20%26%20ETL%20Workflows-E9E9EB?style=flat&labelColor=E9E9EB&color=E9E9EB" />
-
-<br>
-
-<img src="https://img.shields.io/badge/Exploring%20Cloud%20%26%20Big%20Data-E9E9EB?style=flat&labelColor=E9E9EB&color=E9E9EB" />
-
-<br>
-
-<img src="https://img.shields.io/badge/Interested%20in%20AI%20%26%20Data--Driven%20Systems-E9E9EB?style=flat&labelColor=E9E9EB&color=E9E9EB" />
-
-<br><br>
-
-**Reach out to me**
-
-<a href="https://github.com/riy3d">
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" />
+<a href="https://github.com/riy3ddd">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="40"/>
 </a>
-
+&nbsp;
 <a href="https://www.linkedin.com/in/riyad-ayman-771585361/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="40"/>
 </a>
-
+&nbsp;
 <a href="mailto:riyadaymanshora@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="40"/>
 </a>
 
-<br><br>
+<br/><br/>
 
-**Explore my repositories:** 
-<a href="https://github.com/riy3d?tab=repositories">My GitHub Repositories</a>
+<img src="https://komarev.com/ghpvc/?username=riy3ddd&style=for-the-badge&color=36BCF7" alt="Profile Views"/>
 
 </div>
 
