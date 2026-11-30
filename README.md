@@ -1,16 +1,4 @@
 # Riyad Ayman Shoura
-<div align="left">
-
-### Hi there 👋
-
-<img src="https://readme-typing-svg.demolab.com?font=Arial&weight=400&size=17&duration=2500&pause=1200&color=333333&background=E9E9EB&vCenter=true&width=750&height=45&lines=Hi%2C+I'm+Riyad" />
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Arial&weight=400&size=17&duration=3500&pause=1200&color=333333&background=E9E9EB&vCenter=true&width=750&height=65&lines=Mathematics+%26+Computer+Science+Student;Aspiring+Data+Engineer;Building+End-to-End+Data+Pipelines;Exploring+Cloud+%26+Big+Data;Interested+in+AI+%26+Data-Driven+Systems" />
-
-</div>
-
 
 ### Mathematics & Computer Science Student | Aspiring Data Engineer
 
