@@ -79,102 +79,81 @@
 
 <!-- END ABOUT ME -->
 ---
-<div align="center">
+<!-- TECHNICAL SKILLS -->
 
-# ⚡ Technical Arsenal
+<h2 align="center">🛠️ Technical Skills</h2>
 
-<p>
-  <i>Technologies, Tools & Engineering Foundations</i>
+<p align="center">
+  <samp>PROGRAMMING • DATABASES • DATA ENGINEERING • DEVELOPMENT TOOLS</samp>
 </p>
 
 <br/>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<!-- PROGRAMMING LANGUAGES -->
 
 <h3 align="center">💻 Programming Languages</h3>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white"/>
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://skillicons.dev/icons?i=python,cs,cpp" alt="Programming Languages" />
 </p>
 
-</td>
-<td width="50%" valign="top">
+<div align="center">
 
-<h3 align="center">🗄️ Databases</h3>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white"/>
+<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white"/>
 
-<p align="center">
-<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
-</p>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<h3 align="center">🔄 Data Engineering</h3>
-
-<p align="center">
-<img src="https://img.shields.io/badge/ETL-6C63FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Data_Processing-00897B?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Data_Modeling-3949AB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Web_Scraping-FF9800?style=for-the-badge"/>
-</p>
-
-</td>
-<td width="50%" valign="top">
-
-<h3 align="center">🛠️ Development Tools</h3>
-
-<p align="center">
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-<img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white"/>
-<img src="https://img.shields.io/badge/SSMS-CC2927?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
-</p>
-
-</td>
-</tr>
-
-<tr>
-<td colspan="2" valign="top">
-
-<h3 align="center">🧠 Computer Science & Engineering Foundations</h3>
-
-<p align="center">
-<img src="https://img.shields.io/badge/OOP-673AB7?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/DSA-1565C0?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Database_Design-00897B?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Normalization-3949AB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/System_Design-455A64?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Agile-FF9800?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Scrum-6C63FF?style=for-the-badge"/>
-</p>
-
-</td>
-</tr>
-</table>
+</div>
 
 <br/>
 
-<img src="https://img.shields.io/badge/CONTINUOUSLY-LEARNING-36BCF7?style=flat-square"/>
-<img src="https://img.shields.io/badge/BUILDING-REAL_PROJECTS-00A86B?style=flat-square"/>
-<img src="https://img.shields.io/badge/FOCUSED_ON-DATA_ENGINEERING-8A2BE2?style=flat-square"/>
+<!-- DATABASES & DATA ENGINEERING -->
+
+<h3 align="center">🗄️ Databases &amp; Data Engineering</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite" alt="Database Technologies" />
+</p>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Relational%20Database%20Design-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Database%20Modeling%20%26%20Normalization-6366F1?style=flat-square"/>
+<img src="https://img.shields.io/badge/SQL%20Querying-0EA5E9?style=flat-square"/>
+<img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/ETL%20Fundamentals-8B5CF6?style=flat-square"/>
+<img src="https://img.shields.io/badge/Data%20Processing-06B6D4?style=flat-square"/>
+<img src="https://img.shields.io/badge/REST%20API%20Integration-16A34A?style=flat-square"/>
+<img src="https://img.shields.io/badge/Web%20Scraping%20Fundamentals-F59E0B?style=flat-square"/>
 
 </div>
+
+<br/>
+
+<!-- TOOLS -->
+
+<h3 align="center">⚙️ Tools &amp; Development Environment</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,linux" alt="Development Tools" />
+</p>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL%20Server%20Management%20Studio-CC2927?style=flat-square"/>
+<img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white"/>
+
+</div>
+
+<br/>
+
 ---
 
 <!-- COMPUTER SCIENCE FOUNDATIONS -->
